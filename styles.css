@@ -1,0 +1,11 @@
+.hex-color-swatch {
+  display: inline-block;
+  width: 0.85em;
+  height: 0.65em;
+  border-radius: 3px;
+  background-color: var(--swatch-color, transparent);
+  border: 1px solid rgba(128, 128, 128, 0.4);
+  vertical-align: middle;
+  margin-right: 3px;
+  flex-shrink: 0;
+}

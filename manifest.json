@@ -1,0 +1,10 @@
+{
+  "id": "hex-color-preview",
+  "name": "Hex Color Preview",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Shows a color swatch next to hex color values in the editor and reading view.",
+  "author": "hildy",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}

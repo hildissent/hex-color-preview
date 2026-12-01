@@ -1,0 +1,14 @@
+# dependencies
+node_modules
+
+# build output (publish via releases, not the repo)
+main.js
+
+# plugin settings written by Obsidian
+data.json
+
+# editors and OS
+.vscode
+.idea
+*.iml
+.DS_Store
